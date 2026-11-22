@@ -80,7 +80,7 @@ function Navigation() {
         <span>Localyze</span>
       </Link>
       <p className="sidebar-tagline" lang="hi">
-        दुकान से दिल तक
+        दिल से दुकान तक
       </p>
       <p className="sidebar-label">{isBusiness ? 'Business account' : 'Your neighbourhood'}</p>
       <nav className="main-nav" aria-label="Main navigation">
